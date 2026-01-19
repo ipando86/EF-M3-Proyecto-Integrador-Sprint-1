@@ -1,0 +1,42 @@
+/* style.css */
+
+body {
+    background-color: #f8f9fa; /* Fondo gris muy suave para toda la página */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Imagen de fondo suave para el header (Punto A) */
+.hero-section {
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1495521821757-a1efb6729352?ixlib=rb-1.2.1&auto=format&fit=crop&w=1000&q=80');
+    background-size: cover;
+    background-position: center;
+}
+
+/* Ajustes a las tarjetas (Punto B) */
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: none; /* Quitamos el borde por defecto para un look más moderno */
+}
+
+/* Efecto Hover para interactividad */
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15) !important;
+}
+
+/* Ajuste de imágenes para que siempre tengan la misma altura */
+.card-img-top {
+    height: 200px;
+    object-fit: cover; /* Evita que la imagen se deforme */
+}
+
+/* Color personalizado para el botón principal */
+.btn-primary {
+    background-color: #ff6b6b;
+    border-color: #ff6b6b;
+}
+
+.btn-primary:hover {
+    background-color: #ff4757;
+    border-color: #ff4757;
+}
